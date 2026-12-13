@@ -11,7 +11,7 @@
 
 **Disponible aproximadamente a las:** calculando…
 
-<sub>Última actualización: 21:04 (hora de Ecuador) · esta página se actualiza sola cada 5 minutos</sub>
+<sub>Última actualización: 21:07 (hora de Ecuador) · esta página se actualiza sola cada 5 minutos</sub>
 
 </div>
 
